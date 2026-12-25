@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enquire | People Story Collective</title>
+<meta name="description" content="Tell us about your project, ask about Rasakam, or send a press enquiry.">
+<link rel="icon" href="assets/images/logo.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/enquire.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="People Story Collective, home"><img src="assets/images/logo.png" alt="" width="56" height="56"><span>People Story<br>Collective</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="press.html">Press</a></li>
+        <li class="has-sub"><a href="rasakam.html">Rasakam</a><button class="more-nav" type="button" aria-expanded="false" aria-controls="sub" aria-label="Show Rasakam pages"></button><ul class="sub" id="sub"><li><a href="rasakam.html#journeys">Curated Journeys</a></li><li><a href="rasakam.html#sessions">Sessions</a></li><li><a href="space.html">Space</a></li></ul></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li class="ask"><a class="here" aria-current="page" href="enquire.html">Enquire</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="write">
+    <div class="stage" data-done="0">
+      <div class="photo"><img src="assets/images/kathakali.webp" alt="Kathakali performer in profile, make-up being applied"></div>
+      <div><h1>Tell us about your project</h1><p>Films, photography and immersive experiences that connect audiences to the stories that matter.</p></div>
+    </div>
+    <div class="letter">
+      <!-- TODO: post to the site's enquiry endpoint. Until then, sending opens the visitor's own email app with the message filled in -->
+      <form class="enquiry" novalidate>
+        <div class="field wide pick"><label for="about">What are you looking for?</label><div><select id="about" name="about" required aria-describedby="about-err"><option value="">Choose a service</option><optgroup label="Our services"><option value="Documentary and short films">Documentary and short films</option><option value="Photography and videography of art forms">Photography and videography of art forms</option><option value="End-to-end video and audio production">End-to-end video and audio production</option><option value="Cultural archiving">Cultural archiving</option></optgroup><optgroup label="The Rasakam Collection"><option value="Rasakam: Curated Journeys">Curated Journeys</option><option value="Rasakam: Sessions">Sessions</option><option value="Hiring the space">Hiring the space</option></optgroup><optgroup label="Something else"><option value="Press">Press enquiry</option><option value="It is not listed here">It is not listed here</option></optgroup></select></div><p class="err" id="about-err"></p></div>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" required aria-describedby="name-err" type="text" autocomplete="name"><p class="err" id="name-err"></p></div>
+        <div class="field"><label for="from">Email</label><input id="from" name="from" required aria-describedby="from-err" type="email" autocomplete="email" inputmode="email"><p class="err" id="from-err"></p></div>
+        <div class="field wide"><label for="message">Tell us more about it</label><textarea id="message" name="message" required aria-describedby="message-err" rows="4"></textarea><p class="err" id="message-err"></p></div>
+        <div class="send"><button class="btn" type="submit">Send Enquiry</button><p role="status"></p></div>
+      </form>
+    </div>
+  </section>
+  <section class="band mist direct">
+    <h2 class="h2">Or call or write to us</h2>
+    <a class="mail" href="mailto:peoplestorycollective@gmail.com"><span class="sr">Email </span>peoplestorycollective@gmail.com</a>
+    <p class="calls"><a href="tel:+919846267843"><span class="sr">Call </span>+91 98462 67843</a><a href="tel:+919746661515"><span class="sr">Call </span>+91 97466 61515</a></p>
+    <div class="actions"><a class="btn" href="https://www.youtube.com/@peoplestorycollective">YouTube</a><a class="btn alt" href="https://www.instagram.com/peoplestorycollective">Instagram</a></div>
+  </section>
+</main>
+
+<footer>
+  <div class="sign">
+    <div><h2>People Story Collective</h2><p>Stories of people, art and heritage.</p></div>
+    <img src="assets/images/mark.png" alt="">
+  </div>
+  <div class="foot">
+    <ul><li><a href="work.html">Work</a></li><li><a href="services.html">Services</a></li><li><a href="press.html">Press</a></li><li><a href="rasakam.html">Rasakam</a></li><li><a href="blog.html">Blog</a></li><li><a href="enquire.html">Enquire</a></li></ul>
+    <ul><li><a href="mailto:peoplestorycollective@gmail.com">peoplestorycollective@gmail.com</a></li><li><a href="tel:+919846267843">+91 98462 67843</a></li><li><a href="tel:+919746661515">+91 97466 61515</a></li><li><a href="https://www.youtube.com/@peoplestorycollective">YouTube</a></li><li><a href="https://www.instagram.com/peoplestorycollective">Instagram</a></li></ul>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/enquire.js"></script>
+</body>
+</html>

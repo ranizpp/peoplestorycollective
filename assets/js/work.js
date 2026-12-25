@@ -1,0 +1,2 @@
+const chips=[...document.querySelectorAll('.filters button')],films=[...document.querySelectorAll('.grid li')],told=document.querySelector('.top-films [role=status]');
+chips.forEach(c=>c.addEventListener('click',()=>{const k=c.dataset.kind;chips.forEach(x=>x.setAttribute('aria-pressed',x===c));films.forEach(f=>f.hidden=!!k&&f.dataset.kind!==k);const n=films.filter(f=>!f.hidden).length;told.textContent=n+(n===1?' film':' films')}));

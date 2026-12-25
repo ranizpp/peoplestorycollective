@@ -1,0 +1,30 @@
+/* Rasakam page */
+.word{min-height:calc(100svh - var(--bar));display:flex;flex-direction:column;justify-content:space-between;gap:56px;padding:clamp(40px,4vw,64px) var(--gutter) clamp(44px,4.4vw,72px)}
+.word h1{font-weight:500;font-size:min(25.5vw,58svh);line-height:.8;letter-spacing:-.065em;margin:.06em 0 0 -.045em;white-space:nowrap}
+.word h1 span{transition:color .4s}
+.word h1 span:first-child{color:#8d8d8d}
+.word dl{display:grid;grid-template-columns:5fr 2fr 5fr;gap:28px var(--gap);margin:0}
+.word dl div{border-top:1px solid #555;padding-top:16px}
+.word dt{font-weight:500;font-size:clamp(1.5rem,2.2vw,2rem);letter-spacing:-.02em;line-height:1.2}
+.word dd{margin:6px 0 0;color:#cfcfcf;line-height:1.55;max-width:27em}
+.word:has(dl div:nth-child(1):hover) h1 span:last-child,.word:has(dl div:nth-child(2):hover) h1 span:first-child{color:#3a3a3a}
+.word:has(dl div:nth-child(1):hover) h1 span:first-child,.word:has(dl div:nth-child(3):hover) h1 span{color:#fff}
+.wider .say{max-width:27em;font-size:clamp(1.625rem,3.5vw,3.25rem);line-height:1.2}
+.wonder{display:grid;grid-template-columns:6fr 6fr}
+.wonder .photo{min-height:clamp(420px,54vw,840px);position:relative}
+.wonder .photo img{position:absolute;inset:0}
+.wonder>div:last-child{display:flex;flex-direction:column;justify-content:center;gap:clamp(28px,3vw,48px);padding:clamp(48px,5vw,88px) var(--gutter) clamp(48px,5vw,88px) clamp(28px,4.4vw,72px)}
+.wonder blockquote{margin:0}
+.wonder blockquote p{font-weight:500;font-size:clamp(1.625rem,2.8vw,2.75rem);line-height:1.12;letter-spacing:-.026em;text-wrap:pretty}
+.wonder footer{all:unset;display:block;margin-top:20px;color:var(--text)}
+.wonder .sum{max-width:36em}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);margin-top:clamp(52px,6vw,92px)}
+.offers .photo{aspect-ratio:3/4}
+.offers .photo img{filter:grayscale(1) contrast(1.22) brightness(.9)}
+.offers li:hover .photo img{filter:none}
+.offers h3{font-weight:500;font-size:clamp(1.5rem,2.3vw,2.125rem);line-height:1.1;letter-spacing:-.024em;margin-top:24px}
+.offers .sum{margin-top:10px;max-width:24em}
+.first{display:grid;grid-template-columns:7fr 5fr;gap:32px var(--gap);align-items:end;padding:clamp(72px,8vw,128px) var(--gutter) var(--section)}
+.first .lead{margin-bottom:18px;font-size:1.375rem}
+@media(max-width:900px){.word{min-height:0}.word dl,.wonder,.first{grid-template-columns:1fr}.wonder>div:last-child{padding-inline:var(--gutter)}}
+@media(max-width:640px){.offers{grid-template-columns:1fr;gap:52px}.offers .photo{aspect-ratio:1.1}}
